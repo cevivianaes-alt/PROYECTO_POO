@@ -1,0 +1,11 @@
+/home/user/centro-estetico-api/CentroEstetico.Dominio/bin/Debug/net9.0/CentroEstetico.Dominio.deps.json
+/home/user/centro-estetico-api/CentroEstetico.Dominio/bin/Debug/net9.0/CentroEstetico.Dominio.dll
+/home/user/centro-estetico-api/CentroEstetico.Dominio/bin/Debug/net9.0/CentroEstetico.Dominio.pdb
+/home/user/centro-estetico-api/CentroEstetico.Dominio/obj/Debug/net9.0/CentroEstetico.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/centro-estetico-api/CentroEstetico.Dominio/obj/Debug/net9.0/CentroEstetico.Dominio.AssemblyInfoInputs.cache
+/home/user/centro-estetico-api/CentroEstetico.Dominio/obj/Debug/net9.0/CentroEstetico.Dominio.AssemblyInfo.cs
+/home/user/centro-estetico-api/CentroEstetico.Dominio/obj/Debug/net9.0/CentroEstetico.Dominio.csproj.CoreCompileInputs.cache
+/home/user/centro-estetico-api/CentroEstetico.Dominio/obj/Debug/net9.0/CentroEstetico.Dominio.dll
+/home/user/centro-estetico-api/CentroEstetico.Dominio/obj/Debug/net9.0/refint/CentroEstetico.Dominio.dll
+/home/user/centro-estetico-api/CentroEstetico.Dominio/obj/Debug/net9.0/CentroEstetico.Dominio.pdb
+/home/user/centro-estetico-api/CentroEstetico.Dominio/obj/Debug/net9.0/ref/CentroEstetico.Dominio.dll

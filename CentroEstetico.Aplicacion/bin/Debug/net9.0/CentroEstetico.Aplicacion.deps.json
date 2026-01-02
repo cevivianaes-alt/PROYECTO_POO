@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "CentroEstetico.Aplicacion/1.0.0": {
+        "dependencies": {
+          "CentroEstetico.Dominio": "1.0.0"
+        },
+        "runtime": {
+          "CentroEstetico.Aplicacion.dll": {}
+        }
+      },
+      "CentroEstetico.Dominio/1.0.0": {
+        "runtime": {
+          "CentroEstetico.Dominio.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CentroEstetico.Aplicacion/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CentroEstetico.Dominio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
