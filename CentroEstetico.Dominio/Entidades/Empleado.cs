@@ -2,6 +2,7 @@ namespace CentroEstetico.Dominio.Entidades
 {
     public class Empleado : Persona
     {
-        // propiedades
+        public string Cargo { get; set; } = string.Empty;
+        //se hereda de persona
     }
 }

@@ -26,3 +26,4 @@
 /home/user/centro-estetico-api/obj/Debug/net9.0/myapp.pdb
 /home/user/centro-estetico-api/obj/Debug/net9.0/myapp.genruntimeconfig.cache
 /home/user/centro-estetico-api/obj/Debug/net9.0/ref/myapp.dll
+/home/user/centro-estetico-api/obj/Debug/net9.0/myapp.sourcelink.json

@@ -8,6 +8,7 @@
 /home/user/centro-estetico-api/CentroEstetico.Aplicacion/obj/Debug/net9.0/CentroEstetico.Aplicacion.AssemblyInfoInputs.cache
 /home/user/centro-estetico-api/CentroEstetico.Aplicacion/obj/Debug/net9.0/CentroEstetico.Aplicacion.AssemblyInfo.cs
 /home/user/centro-estetico-api/CentroEstetico.Aplicacion/obj/Debug/net9.0/CentroEstetico.Aplicacion.csproj.CoreCompileInputs.cache
+/home/user/centro-estetico-api/CentroEstetico.Aplicacion/obj/Debug/net9.0/CentroEstetico.Aplicacion.sourcelink.json
 /home/user/centro-estetico-api/CentroEstetico.Aplicacion/obj/Debug/net9.0/CentroEs.E8666233.Up2Date
 /home/user/centro-estetico-api/CentroEstetico.Aplicacion/obj/Debug/net9.0/CentroEstetico.Aplicacion.dll
 /home/user/centro-estetico-api/CentroEstetico.Aplicacion/obj/Debug/net9.0/refint/CentroEstetico.Aplicacion.dll
