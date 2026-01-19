@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CentroEstetico.Aplicacion")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ddec2836f364923bd075ba1ca0acc240daf9af71")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f3185c0aba4f924c1cdbe3e7cc9e437c42fd8a8f")]
 [assembly: System.Reflection.AssemblyProductAttribute("CentroEstetico.Aplicacion")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CentroEstetico.Aplicacion")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
